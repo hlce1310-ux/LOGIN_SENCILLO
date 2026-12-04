@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --ink: #172033;
+  --muted: #7b8497;
+  --primary: #5146e5;
+  --primary-dark: #4035c7;
+  --line: #e8eaf1;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; padding: 38px 22px 18px;
+  display: flex; flex-direction: column; justify-content: center; align-items: center;
+  color: var(--ink); font-family: 'DM Sans', sans-serif;
+  background: radial-gradient(circle at 12% 12%, #e9eaff 0, transparent 30%),
+              radial-gradient(circle at 90% 88%, #e1f5ff 0, transparent 28%), #f5f6fb;
+}
+.page-shell {
+  width: min(1080px, 100%); min-height: 650px; display: grid;
+  grid-template-columns: 1fr 0.92fr; overflow: hidden;
+  background: #fff; border: 1px solid rgba(225,228,239,.9);
+  border-radius: 28px; box-shadow: 0 28px 80px rgba(32, 42, 82, .13);
+}
+.login-card { padding: 48px clamp(32px, 6vw, 76px) 34px; display: flex; flex-direction: column; }
+.brand { display: flex; align-items: center; gap: 12px; }
+.brand-logo { width: 42px; height: 42px; object-fit: contain; }
+.brand-name { font: 800 15px 'Manrope', sans-serif; letter-spacing: 1.8px; }
+.brand-dot { color: var(--primary); }
+.intro { margin: 54px 0 30px; }
+.eyebrow { color: var(--primary); font-size: 10px; font-weight: 700; letter-spacing: 2.1px; margin: 0 0 15px; }
+h1 { font: 800 clamp(30px, 4vw, 40px)/1.16 'Manrope', sans-serif; letter-spacing: -1.7px; margin: 0; }
+h1 span { color: var(--primary); }
+.subtitle { color: var(--muted); font-size: 13px; line-height: 1.75; max-width: 340px; margin: 15px 0 0; }
+.login-form { display: flex; flex-direction: column; gap: 19px; }
+.field label, .label-row label { display: block; font-size: 12px; font-weight: 700; margin-bottom: 9px; }
+.label-row { display: flex; justify-content: space-between; align-items: center; }
+.label-row label { margin-bottom: 9px; }
+.text-link { color: var(--primary); font-size: 11px; font-weight: 700; text-decoration: none; margin-bottom: 9px; }
+.text-link:hover { text-decoration: underline; }
+.input-wrap { height: 49px; display: flex; align-items: center; gap: 11px; padding: 0 14px; border: 1px solid var(--line); border-radius: 11px; background: #fbfcfe; transition: .2s; }
+.input-wrap:focus-within { border-color: #8179f0; box-shadow: 0 0 0 3px rgba(81,70,229,.09); background: #fff; }
+.input-wrap > svg { width: 17px; height: 17px; flex: 0 0 auto; fill: none; stroke: #9aa2b3; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.input-wrap input { min-width: 0; flex: 1; border: 0; outline: 0; background: transparent; color: var(--ink); font: 12px 'DM Sans', sans-serif; }
+.input-wrap input::placeholder { color: #aeb4c1; }
+.toggle-password { border: 0; padding: 4px; display: grid; place-items: center; cursor: pointer; background: transparent; }
+.toggle-password svg { width: 18px; height: 18px; fill: none; stroke: #929bad; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.field-error { display: block; min-height: 13px; margin-top: 5px; color: #d04444; font-size: 10px; }
+.remember { display: flex; align-items: center; gap: 9px; margin-top: -4px; color: #697286; font-size: 11px; cursor: pointer; }
+.remember input { position: absolute; opacity: 0; }
+.custom-check { width: 16px; height: 16px; border: 1px solid #d8dce7; border-radius: 4px; display: inline-block; position: relative; }
+.remember input:checked + .custom-check { background: var(--primary); border-color: var(--primary); }
+.remember input:checked + .custom-check::after { content: '✓'; color: white; position: absolute; left: 3px; top: -1px; font-size: 12px; }
+.submit-btn { width: 100%; height: 51px; border: 0; border-radius: 11px; display: flex; justify-content: center; align-items: center; gap: 12px; color: white; background: linear-gradient(100deg, #5146e5, #7166f4); font: 700 12px 'DM Sans', sans-serif; cursor: pointer; box-shadow: 0 9px 20px rgba(81,70,229,.22); transition: transform .2s, box-shadow .2s; }
+.submit-btn:hover { transform: translateY(-2px); box-shadow: 0 13px 24px rgba(81,70,229,.28); }
+.submit-btn svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.form-message { min-height: 15px; margin: -10px 0 0; font-size: 11px; color: #21845b; text-align: center; }
+.card-footer { display: flex; align-items: center; gap: 12px; margin-top: auto; padding-top: 26px; }
+.footer-line { width: 24px; height: 2px; border-radius: 2px; background: #c9c5ff; }
+.card-footer p { color: #9aa1b0; font-size: 10px; margin: 0; }
+.visual-panel { position: relative; overflow: hidden; padding: 42px 44px; display: flex; flex-direction: column; justify-content: space-between; color: white; background: linear-gradient(145deg, #22234f 0%, #34317b 50%, #5146d9 100%); }
+.visual-top, .visual-bottom { position: relative; z-index: 2; display: flex; align-items: center; justify-content: space-between; font-size: 9px; letter-spacing: 1.7px; font-weight: 700; color: rgba(255,255,255,.72); }
+.visual-top { justify-content: flex-start; gap: 9px; }
+.status-dot { width: 7px; height: 7px; border-radius: 50%; background: #6ee7c1; box-shadow: 0 0 12px #6ee7c1; }
+.visual-content { position: relative; z-index: 2; margin-top: -12px; }
+.quote-mark { font: 800 88px/.7 Georgia, serif; color: rgba(255,255,255,.28); margin-bottom: 20px; }
+.visual-content h2 { font: 800 clamp(31px, 4vw, 43px)/1.2 'Manrope', sans-serif; letter-spacing: -1.8px; margin: 0; }
+.visual-content h2 em { color: #b9b5ff; font-style: normal; }
+.visual-content p { max-width: 300px; color: rgba(255,255,255,.68); font-size: 12px; line-height: 1.8; margin-top: 22px; }
+.visual-index { color: rgba(255,255,255,.42); }
+.orb { position: absolute; border: 1px solid rgba(255,255,255,.12); border-radius: 50%; pointer-events: none; }
+.orb-one { width: 430px; height: 430px; right: -190px; top: 80px; box-shadow: 0 0 0 35px rgba(255,255,255,.025), 0 0 0 70px rgba(255,255,255,.02); }
+.orb-two { width: 220px; height: 220px; left: -140px; bottom: -100px; background: rgba(134,127,255,.12); }
+.site-footer { padding: 17px 0 0; color: #a0a6b5; font-size: 10px; text-align: center; }
+@media (max-width: 760px) {
+  body { padding: 18px 12px; }
+  .page-shell { grid-template-columns: 1fr; min-height: auto; max-width: 480px; border-radius: 22px; }
+  .login-card { padding: 30px 28px 25px; min-height: 620px; }
+  .intro { margin-top: 42px; }
+  .visual-panel { min-height: 290px; padding: 28px; }
+  .visual-content h2 { font-size: 31px; }
+  .visual-content p { margin-top: 12px; }
+  .quote-mark { font-size: 60px; margin-bottom: 12px; }
+}
+@media (max-width: 360px) { .login-card { padding-left: 20px; padding-right: 20px; } }

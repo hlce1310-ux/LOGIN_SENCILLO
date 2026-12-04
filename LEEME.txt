@@ -1,0 +1,21 @@
+MI BLOG PERSONAL - LOGIN
+
+Archivos:
+- index.html       estructura de la página
+- estilos.css      diseño adaptable a móviles y escritorio
+- script.js        validación básica y mostrar/ocultar contraseña
+- img/logo.png     logotipo de ejemplo incluido
+
+Cómo probar:
+1. Descomprime la carpeta.
+2. Abre index.html en tu navegador.
+3. Personaliza "MI BLOG" y "Mi Blog Personal" por el nombre de tu blog.
+
+Importante:
+Este proyecto es una interfaz de inicio de sesión (frontend). No autentica usuarios ni protege páginas.
+Para un login real necesitas un backend (por ejemplo PHP + MySQL, Node.js o un proveedor de autenticación),
+contraseñas almacenadas con hash seguro y sesiones/tokens protegidos. No guardes contraseñas en JavaScript
+ni en localStorage.
+No necesitas descargar imágenes adicionales: el logo ya está incluido y el fondo está hecho con CSS.
+Las fuentes DM Sans y Manrope se cargan desde Google Fonts; si prefieres uso sin conexión, puedes quitarlas
+y usar fuentes del sistema.
